@@ -4003,7 +4003,7 @@
           "main": 3,
           "soup": 8,
           "fruit": null,
-          "rice": null,
+          "rice": 1,
           "washMain": 4,
           "washSub": 8
         },
