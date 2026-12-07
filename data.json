@@ -3978,7 +3978,11 @@
       },
       "qrImage": null,
       "treasurerId": null,
-      "settledIds": []
+      "settledIds": [
+        1,
+        3,
+        5
+      ]
     },
     "2026-11-30": {
       "days": {
