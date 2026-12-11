@@ -4234,6 +4234,22 @@
       "qrImage": null,
       "treasurerId": null,
       "settledIds": []
+    },
+    "2026-12-14": {
+      "days": {},
+      "assignments": {
+        "2026-12-14": {
+          "main": 3,
+          "soup": null,
+          "fruit": null,
+          "rice": null,
+          "washMain": null,
+          "washSub": null
+        }
+      },
+      "qrImage": null,
+      "contributors": [],
+      "rolloverOverride": null
     }
   },
   "startWeekKey": "2026-04-27"
