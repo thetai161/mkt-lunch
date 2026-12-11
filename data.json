@@ -4256,7 +4256,7 @@
         },
         "2026-12-16": {
           "main": null,
-          "soup": null,
+          "soup": 5,
           "fruit": null,
           "rice": null,
           "washMain": 4,
