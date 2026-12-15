@@ -4208,7 +4208,7 @@
         },
         "2026-12-10": {
           "main": 3,
-          "soup": 1,
+          "soup": null,
           "fruit": null,
           "rice": 7,
           "washMain": 8,
