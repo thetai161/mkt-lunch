@@ -4370,7 +4370,7 @@
       "assignments": {
         "2026-12-22": {
           "main": 5,
-          "soup": null,
+          "soup": 1,
           "fruit": null,
           "rice": null,
           "washMain": null,
