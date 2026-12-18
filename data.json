@@ -4308,7 +4308,7 @@
           "main": 8,
           "soup": 1,
           "fruit": null,
-          "rice": null,
+          "rice": 3,
           "washMain": 4,
           "washSub": 8
         }
