@@ -4366,7 +4366,23 @@
       ]
     },
     "2026-12-21": {
-      "days": {},
+      "days": {
+        "2026-12-21": {
+          "main": 0,
+          "soup": 50000,
+          "fruit": 0,
+          "rice": 0,
+          "attendees": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ]
+        }
+      },
       "assignments": {
         "2026-12-22": {
           "main": 5,
@@ -4403,7 +4419,9 @@
       },
       "qrImage": null,
       "contributors": [],
-      "rolloverOverride": null
+      "rolloverOverride": null,
+      "treasurerId": null,
+      "settledIds": []
     }
   },
   "startWeekKey": "2026-04-27"
