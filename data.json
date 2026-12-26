@@ -4433,6 +4433,14 @@
           "rice": 3,
           "washMain": null,
           "washSub": null
+        },
+        "2026-12-29": {
+          "main": 3,
+          "soup": null,
+          "fruit": null,
+          "rice": null,
+          "washMain": null,
+          "washSub": null
         }
       },
       "qrImage": null,
