@@ -4427,7 +4427,7 @@
       "days": {},
       "assignments": {
         "2026-12-28": {
-          "main": null,
+          "main": 5,
           "soup": 1,
           "fruit": null,
           "rice": 3,
