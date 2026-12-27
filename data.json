@@ -4446,7 +4446,7 @@
           "main": 1,
           "soup": null,
           "fruit": null,
-          "rice": null,
+          "rice": 7,
           "washMain": null,
           "washSub": null
         },
